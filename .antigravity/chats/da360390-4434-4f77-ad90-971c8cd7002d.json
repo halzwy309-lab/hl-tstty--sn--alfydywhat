@@ -4,5 +4,18 @@
   "createdAt": "2026-12-06T23:45:12.210Z",
   "filename": "da360390-4434-4f77-ad90-971c8cd7002d.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "6812a52d-aebd-4b1d-9232-d603d7243ee6",
+      "role": "user",
+      "content": "احكي بالعربي",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-06T23:48:31.363Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
